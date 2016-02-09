@@ -1,3 +1,4 @@
+```
 root@site101:~# cat /proc/cpuinfo
 processor       : 0
 vendor_id       : Geode by NSC
@@ -20,3 +21,5 @@ clflush size    : 32
 cache_alignment : 32
 address sizes   : 32 bits physical, 32 bits virtual
 power management:
+
+```
