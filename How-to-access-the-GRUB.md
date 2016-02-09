@@ -8,31 +8,7 @@ root@site101:/# [ 1469.354297] br0: port 2(wifi0) entering forwarding state
 [ 1470.592862] sd 0:0:0:0: [sda] Synchronizing SCSI cache
 [ 1470.655050] Restarting system.
 [ 1470.664487] machine restart
-
-
 POST: 012345689bcefghipsajklnopqr,,,tvwxy
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 comBIOS ver. 1.31  20070408  Copyright (C) 2000-2007 Soekris Engineering.
 
@@ -88,14 +64,6 @@ GRUB loading, please wait...
          completions.  Anywhere else TAB lists the possible
          completions of a device/filename.  ESC at any time
          exits. ]
-
-grub> ls
-
-Error 27: Unrecognized command
-
-grub> /h
-
-Error 27: Unrecognized command
 
 grub> help
 blocklist FILE                         boot
