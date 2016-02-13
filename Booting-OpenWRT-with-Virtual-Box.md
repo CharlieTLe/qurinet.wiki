@@ -1,0 +1,1 @@
+You might need to put cpuidle.off=1 in the kernel flag in the GRUB by pressing e at bootup.
