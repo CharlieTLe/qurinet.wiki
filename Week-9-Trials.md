@@ -18,7 +18,6 @@ Old Device Drivers:
 
 kmod-ath - 2.6.39.4+2012-04-13-1
 
-
 kmod-ath5k - 2.6.39.4+2012-04-13-1
 
 
