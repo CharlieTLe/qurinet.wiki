@@ -53,3 +53,6 @@ Site 38 LSPCI Output:
 
 
 All important packages under /lib/modules/2.6.39.4/
+
+
+RESTORE FIRSTBOOT FILE!!!
