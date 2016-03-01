@@ -13,6 +13,17 @@ For nl80211, one needs:
 libnl-tiny - 0.1-3, kmod-cfg80211 - 2.6.39.4+2012-04-13-1, kmod-mac80211 - 2.6.39.4+2012-04-13-1
 
 
+Dependencies:
+
+kmod-crypto-aes - 2.6.39.4-1
+
+kmod-crypto-arc4 - 2.6.39.4-1
+
+kmod-crypto-core - 2.6.39.4-1
+
+kmod-crypto-hw-geode - 2.6.39.4-1
+
+
 Old Device Drivers:
 
 
@@ -29,6 +40,9 @@ kmod-ath9k-common - 2.6.39.4+2012-04-13-1
 
 
 kmod-ath9k-htc - 2.6.39.4+2012-04-13-1
+
+
+
 
 Site 38 LSPCI Output:
 
