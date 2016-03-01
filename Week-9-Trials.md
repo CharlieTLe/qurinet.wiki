@@ -50,3 +50,6 @@ Site 38 LSPCI Output:
 00:0e.0 Network controller: Atheros Communications Inc. AR922X Wireless Network Adapter (rev 01)
 
 00:0f.0 Network controller: Atheros Communications Inc. AR922X Wireless Network Adapter (rev 01)
+
+
+All important packages under /lib/modules/2.6.39.4/
