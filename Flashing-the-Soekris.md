@@ -14,7 +14,7 @@
 - Restart the router by pressing the button on the back
 - Within the first five seconds press Ctrl-P to go into the monitor
 - Enter PXE Boot (this is a huge step and is mostly hand waved)
- - Tutorial Link in [NETBOOT](https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT)
+ - Tutorial Link in [NETBOOT][NETBOOT]
 - Login with root
 - Modify the menu.lst
  - `mount /dev/hda1 /mnt`
@@ -37,4 +37,6 @@
  - `umount /mnt`
 - Image too large to to PXE so we cat it onto the device driver `/dev/hda2`
  - `vim image_download.sh`
- - Edit parameter via the instructions in NETBOOT file.
+ - Edit parameter via the instructions in [NETBOOT][NETBOOT] file.
+
+[NETBOOT]: https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT
