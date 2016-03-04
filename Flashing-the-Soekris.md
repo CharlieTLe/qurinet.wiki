@@ -3,8 +3,6 @@
 
 ##Ubuntu Style
 
-###Prerequisites
-
 - Power up the router
 - Connect it to the serial/USB adapter
 - Access serial port for screen.
