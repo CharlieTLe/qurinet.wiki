@@ -24,3 +24,12 @@
  - Ensure that each kernel command is one line instead of two
  - Perform the same task on the failsafe line
  - `cat/mnt/boot/grub/menu.lst` and confirm that they are all on one line
+ - Insert screenshot of a configuration
+- SFTP into your computer from the box
+ - `sftp hostname_of_your_computer@your_static_ip_address`
+- Get the VM Linuz image file
+ - `get openwrt-x86-generic-vmlinuz`
+- Quit SFTP
+ - `quit`
+- Move the vmlinuz over the existing vmlinuz
+ - `mv openwrt-x86-generic-vmlinuz vmlinuz`
