@@ -34,10 +34,12 @@
 - Unmount /mnt
  - `umount /mnt`
 - Image too large to to PXE so we cat it onto the device driver `/dev/hda2`
- - `vim image_download.sh`
+ - `vim /root/image_download.sh`
  - Edit parameter via the instructions in [NETBOOT][NETBOOT] file.
 - Set the image path to `openwrt-x86-genneric-rootfs-squashfs.img` on local computer. This is the full path.
 - On the set node image, change it to `set_node_image "/dev/hda2"`
 - Check to see if the change you made were good.
+- Run the image_download script: `/root/image_download.sh`
+- After `dd` runs, reboot the router..
 
 [NETBOOT]: https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT
