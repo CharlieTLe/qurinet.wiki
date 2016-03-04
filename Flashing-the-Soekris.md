@@ -31,5 +31,10 @@
  - `get openwrt-x86-generic-vmlinuz`
 - Quit SFTP
  - `quit`
-- Move the vmlinuz over the existing vmlinuz
- - `mv openwrt-x86-generic-vmlinuz vmlinuz`
+- Copy the kernel to the bootloader.
+ - `cp openwrt-x86-generic-vmlinuz /mnt/boot/vmlinuz`
+- Unmount /mnt
+ - `umount /mnt`
+- Image too large to to PXE so we cat it onto the device driver `/dev/hda2`
+ - `vim image_download.sh`
+ - Edit parameter via the instructions in NETBOOT file.
