@@ -52,11 +52,13 @@
  - Make sure all the parameters have =1 next to them so that they are enabled
 - Disable ipv6
  - `vim /etc/sysctl.conf`
- - ```# to disable IPv6 on all interfaces system wide
+```
+# to disable IPv6 on all interfaces system wide
 net.ipv6.conf.all.disable_ipv6 = 1
 
 # to disable IPv6 on a specific interface (e.g., eth0, lo)
 net.ipv6.conf.lo.disable_ipv6 = 1
-net.ipv6.conf.eth0.disable_ipv6 = 1```
+net.ipv6.conf.eth0.disable_ipv6 = 1
+```
 
 [NETBOOT]: https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT
