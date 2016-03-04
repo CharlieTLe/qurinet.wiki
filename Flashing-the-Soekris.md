@@ -11,3 +11,8 @@
  - `chmod 777 /dev/ttyUSB0`
 - Connect via screen on the serial port
  - `screen /dev/ttyUSB0 9600`
+- Restart the router by pressing the button on the back
+- Within the first five seconds press Ctrl-P to go into the monitor
+- Enter PXE Boot (this is a huge step and is mostly hand waved)
+ - Tutorial Link in [NETBOOT](https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT)
+
