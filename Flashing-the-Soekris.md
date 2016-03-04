@@ -20,4 +20,7 @@
  - `mount /dev/hda1 /mnt`
 - Flash the image on the second partition
  - `vim /mnt/boot/grub/menu.lst`
-- Change `rootfstype` to `squashfs`
+ - Change `rootfstype` to `squashfs`
+ - Ensure that each kernel command is one line instead of two
+ - Perform the same task on the failsafe line
+ - `cat/mnt/boot/grub/menu.lst` and confirm that they are all on one line
