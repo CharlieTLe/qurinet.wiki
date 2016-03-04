@@ -40,6 +40,7 @@
 - On the set node image, change it to `set_node_image "/dev/hda2"`
 - Check to see if the change you made were good.
 - Run the image_download script: `/root/image_download.sh`
-- After `dd` runs, reboot the router..
+- After `dd` runs, reboot the router.
+- Choose OpenWRT in the GRUB
 
 [NETBOOT]: https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT
