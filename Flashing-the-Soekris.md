@@ -42,5 +42,8 @@
 - Run the image_download script: `/root/image_download.sh`
 - After `dd` runs, reboot the router.
 - Choose OpenWRT in the GRUB
+- Set the root password with `passwd`
+- Transfer the new init_mesh_net.sh with SCP // @dinesh Add script to github.
+ - `scp init_mesh_net.sh root@<router_ip>:.
 
 [NETBOOT]: https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT
