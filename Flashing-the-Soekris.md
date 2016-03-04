@@ -15,4 +15,9 @@
 - Within the first five seconds press Ctrl-P to go into the monitor
 - Enter PXE Boot (this is a huge step and is mostly hand waved)
  - Tutorial Link in [NETBOOT](https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT)
-
+- Login with root
+- Modify the menu.lst
+ - `mount /dev/hda1 /mnt`
+- Flash the image on the second partition
+ - `vim /mnt/boot/grub/menu.lst`
+- Change `rootfstype` to `squashfs`
