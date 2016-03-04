@@ -19,6 +19,7 @@
 - Flash the image on the second partition
  - `vim /mnt/boot/grub/menu.lst`
  - Change `rootfstype` to `squashfs`
+ - Change erase size to 512 if it is not a divisor of the chip size
  - Ensure that each kernel command is one line instead of two
  - Perform the same task on the failsafe line
  - `cat/mnt/boot/grub/menu.lst` and confirm that they are all on one line
@@ -45,5 +46,9 @@
 - Set the root password with `passwd`
 - Transfer the new init_mesh_net.sh with SCP // @dinesh Add script to github.
  - `scp init_mesh_net.sh root@<router_ip>:.
+- Create the netd directory
+ - `mkdir /etc/netd`
+- Edit the netd.site file
+ - Make sure all the parameters have =1 next to them so that they are enabled
 
 [NETBOOT]: https://github.com/CharlieTLe/qurinet/blob/master/NETBOOT
