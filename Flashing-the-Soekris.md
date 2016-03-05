@@ -3,6 +3,8 @@
 
 ##Ubuntu Style
 
+### Pre-PXE Boot
+
 - Power up the router
 - Connect it to the serial/USB adapter
 - Access serial port for screen.
@@ -13,6 +15,9 @@
 - Within the first five seconds press Ctrl-P to go into the monitor
 - Enter PXE Boot (this is a huge step and is mostly hand waved)
  - Tutorial Link in [NETBOOT][NETBOOT]
+
+### Modifying PXE Boot For Image
+
 - Login with root
 - Modify the menu.lst
  - `mount /dev/hda1 /mnt`
@@ -42,6 +47,9 @@
 - Check to see if the change you made were good.
 - Run the image_download script: `/root/image_download.sh`
 - After `dd` runs, reboot the router.
+
+### Post Flash Configuration
+
 - Choose OpenWRT in the GRUB
 - Set the root password with `passwd`
 - Transfer the new init_mesh_net.sh with SCP // @dinesh Add script to github.
