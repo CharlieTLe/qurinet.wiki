@@ -58,4 +58,5 @@ All important packages under /lib/modules/2.6.39.4/
 RESTORE FIRSTBOOT FILE!!!
 
 tcpdump -i adhoc0 -c <count> -w <file>
+
 look at file in Wireshark
