@@ -1,0 +1,1 @@
+To add a command to be run on startup, checkout the /etc/init.d/network script and add the command call to the respective functions.
